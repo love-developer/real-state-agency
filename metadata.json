@@ -1,0 +1,6 @@
+{
+  "name": "AURA | Ultra-Luxury Real Estate",
+  "description": "An ultra-premium, high-end real estate platform for elite million-dollar properties worldwide. Built with modern black and gold editorial design, advanced searching, interactive maps, mortgage tools, and parallax animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

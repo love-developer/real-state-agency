@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom Luxury Gold Colors */
+  --color-gold-50: #fbf7ee;
+  --color-gold-100: #f5edd6;
+  --color-gold-200: #ebd8aa;
+  --color-gold-300: #dec17c;
+  --color-gold-400: #d0a653;
+  --color-gold-500: #c49137;
+  --color-gold-600: #aa7729;
+  --color-gold-700: #8c5e21;
+  --color-gold-800: #6f471a;
+  --color-gold-900: #553514;
+  --color-gold-950: #301c0a;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #c49137;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d0a653;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050505;
+  color: #f5edd6;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background: #050505;
+  color: #f5edd6;
+}
+
+.luxury-image-mask {
+  position: relative;
+  overflow: hidden;
+}
+
+.luxury-image-mask::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #050505;
+  transform: scaleY(1);
+  transform-origin: bottom;
+  transition: transform 1.2s cubic-bezier(0.85, 0, 0.15, 1);
+}
+
+.luxury-image-mask.reveal::after {
+  transform: scaleY(0);
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(196, 145, 55, 0.3);
+  color: transparent;
+}
+
